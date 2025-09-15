@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Math_Quiz_App", "Math_Quiz_App.csproj", "{B68F968E-A94F-468B-895A-2239EC547252}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B68F968E-A94F-468B-895A-2239EC547252}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B68F968E-A94F-468B-895A-2239EC547252}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B68F968E-A94F-468B-895A-2239EC547252}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B68F968E-A94F-468B-895A-2239EC547252}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69F204DA-A7CA-4418-A5FE-0E0D8EEED7AC}
+	EndGlobalSection
+EndGlobal
